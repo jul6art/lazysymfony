@@ -1,0 +1,14 @@
+ 1 Logs [2 Toys] 3 Empty
+────────────────────────────────────────────────────────────────────────────────
+Please confirm
+
+ Burn the bear? It cannot be undone.
+ Type bear to confirm.
+
+ > be_
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+dev · 3 rows
+⏎ confirm  esc cancel

@@ -1,0 +1,14 @@
+parameters:
+    level: max
+    phpVersion:
+        min: 80401
+        max: 80699
+    paths:
+        - bin/lazysymfony
+        - src
+        - tests
+        - rector.php
+    excludePaths:
+        # Extends a class that does not exist, on purpose.
+        - tests/Integration/Fixtures/OrphanBridge.php
+    treatPhpDocTypesAsCertain: false

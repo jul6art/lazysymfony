@@ -1,0 +1,14 @@
+[1 Logs] 2 Toys  3 Empty
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Time      Level     Channel   Message
+› 10:00:02  CRITICAL  request   Uncaught PHP Exception RuntimeException: "The payment gateway said no" at ShopController.php line 18
+  10:00:01  WARNING   app       The stock is low {"left":2}
+  10:00:00  DEBUG     doctrine  Executing query: SELECT * FROM shop_order
+  10:00:00  INFO      request   Matched route "order_show". {"route":"order_show"}
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+dev · 4 rows
+l level  ⏎ detail  / search  ⇥ next  ? keys  q quit

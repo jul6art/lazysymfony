@@ -1,0 +1,110 @@
+{
+    "name": "jul6art/lazysymfony",
+    "type": "symfony-bundle",
+    "description": "A terminal UI for Symfony applications: requests, logs, Messenger, migrations and routes, from the keyboard",
+    "keywords": [
+        "symfony",
+        "tui",
+        "terminal",
+        "cli",
+        "messenger",
+        "dev"
+    ],
+    "homepage": "https://github.com/jul6art/lazysymfony",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jul6Art",
+            "email": "admin@devinthehood.com",
+            "homepage": "https://devinthehood.com/"
+        }
+    ],
+    "require": {
+        "php": "^8.4.1",
+        "composer-runtime-api": "^2.2",
+        "symfony/config": "^8.2",
+        "symfony/console": "^8.2",
+        "symfony/dependency-injection": "^8.2",
+        "symfony/framework-bundle": "^8.2",
+        "symfony/http-kernel": "^8.2",
+        "symfony/process": "^8.2",
+        "symfony/tui": "^8.2",
+        "symfony/yaml": "^8.2"
+    },
+    "require-dev": {
+        "doctrine/doctrine-bundle": "^3.4",
+        "doctrine/doctrine-migrations-bundle": "^4.0",
+        "doctrine/orm": "^3.8",
+        "friendsofphp/php-cs-fixer": "^3.95.27",
+        "jul6art/acl-bundle": "^1.5",
+        "jul6art/audit-bundle": "^3.3",
+        "jul6art/devtools": "^3.14",
+        "jul6art/doctrine-mcp": "^1.0",
+        "jul6art/setting-bundle": "^1.5",
+        "phpstan/extension-installer": "^1.4.3",
+        "phpstan/phpstan": "^2.3.4",
+        "phpstan/phpstan-phpunit": "^2.1.1",
+        "phpstan/phpstan-symfony": "^2.1.1",
+        "phpunit/phpunit": "^13.4.5",
+        "rector/rector": "^2.9.6",
+        "symfony/doctrine-messenger": "^8.2",
+        "symfony/filesystem": "^8.2",
+        "symfony/messenger": "^8.2",
+        "symfony/monolog-bundle": "^4.0",
+        "symfony/scheduler": "^8.2",
+        "symfony/security-bundle": "^8.2",
+        "symfony/security-csrf": "^8.2",
+        "symfony/translation": "^8.2",
+        "symfony/web-profiler-bundle": "^8.2"
+    },
+    "suggest": {
+        "symfony/web-profiler-bundle": "The requests panel",
+        "symfony/messenger": "The Messenger panel: transports, failed messages, retry",
+        "symfony/scheduler": "The scheduled tasks panel",
+        "doctrine/doctrine-migrations-bundle": "The migrations panel",
+        "jul6art/audit-bundle": "The panel of the latest audited writes",
+        "jul6art/setting-bundle": "The settings panel, where a value can be changed",
+        "jul6art/acl-bundle": "The \"can this person do that?\" panel",
+        "jul6art/doctrine-mcp": "The entities panel",
+        "jul6art/devtools": "The workflow pages of a route"
+    },
+    "autoload": {
+        "psr-4": {
+            "Jul6Art\\LazySymfony\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Jul6Art\\LazySymfony\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/lazysymfony"
+    ],
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": false,
+            "phpstan/extension-installer": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.x-dev"
+        }
+    },
+    "scripts": {
+        "cs": "php-cs-fixer fix",
+        "cs-check": "php-cs-fixer fix --dry-run --diff",
+        "phpstan": "phpstan analyse --memory-limit=1G",
+        "rector": "rector process",
+        "rector-check": "rector process --dry-run",
+        "test": "phpunit",
+        "qa": [
+            "@cs-check",
+            "@rector-check",
+            "@phpstan",
+            "@test"
+        ]
+    }
+}

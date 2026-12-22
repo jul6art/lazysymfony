@@ -1,0 +1,14 @@
+ 1 Logs [2 Toys] 3 Empty
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Detail
+ Name
+   The bear
+ Note
+   a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note
+   a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note a long note
+   a long note a long note a long note a long note
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+dev · 3 rows
+↑↓ scroll  esc back
